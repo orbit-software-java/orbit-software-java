@@ -1,16 +1,22 @@
-## Hi there 👋
+# Hi there, I'm Luca Rossi 👋
 
-<!--
-**orbit-software-java/orbit-software-java** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **Automation Engineering Student** | ☕ **Java Enthusiast**
 
-Here are some ideas to get you started:
+Welcome to my GitHub profile! I am an Automation Engineering student with a strong passion for software development, focusing primarily on **Java**, console applications, and backend systems.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🚀 About Me
+
+-  Currently studying **Automation Engineering** at **University of Padua**.
+-  Building small-to-medium **Java apps** (CLI & Backend tools).
+-  Always looking to improve my software architecture and coding standards.
+-  Open to **feedback, advice, and collaborations** on Java projects!
+
+---
+
+## 📬 Connect & Collaborate
+
+Feel free to check out my repositories! If you have any suggestions, code reviews, or want to collaborate on a project, don't hesitate to reach out or open an issue.
+
+- 📧 **Email:** [Orbit](mailto:orbitsoftwarecorp@gmail.com)
